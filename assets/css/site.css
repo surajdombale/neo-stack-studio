@@ -285,6 +285,11 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   .hero__actions .btn { flex: 1 1 auto; justify-content: center; }
   .footer__inner { justify-content: center; text-align: center; }
 }
+@media (max-width: 380px) {
+  .hero__title { font-size: 34px; }
+  .section h2 { font-size: 28px; }
+  .id-card__name { font-size: 22px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
