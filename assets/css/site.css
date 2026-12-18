@@ -180,9 +180,9 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .chip.is-active { color: #04101D; background: var(--grad); border-color: transparent; }
 .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 26px; }
 .grid > .card { grid-column: span 4; }
-/* All 7 shown: 3 on the first row, 4 on the second */
-.grid:not(.is-filtered) > .card:nth-child(n+4) { grid-column: span 3; }
-.grid:not(.is-filtered) > .card:nth-child(n+4) h3 { font-size: 18px; }
+/* All 8 shown: two rows of 4 */
+.grid:not(.is-filtered) > .card { grid-column: span 3; }
+.grid:not(.is-filtered) > .card h3 { font-size: 18px; }
 .card {
   display: flex; flex-direction: column;
   border-radius: var(--radius); overflow: hidden;
@@ -253,7 +253,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   .feature--flip .frame { order: 0; }
   .services { grid-template-columns: repeat(2, 1fr); }
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .grid > .card, .grid:not(.is-filtered) > .card:nth-child(n+4) { grid-column: auto; }
+  .grid > .card, .grid:not(.is-filtered) > .card { grid-column: auto; }
   .steps { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
   .steps::before { display: none; }
 }
